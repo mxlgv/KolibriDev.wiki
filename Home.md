@@ -3,7 +3,7 @@
 KolibriOS - DE is a distributive of KolibriOS adapted for developers.
 
 ### How to build
-You need to install FASM:
+You should to install FASM:
 ```bash
 sudo apt install fasm
 ```
