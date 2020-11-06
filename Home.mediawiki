@@ -1,2 +1,0 @@
-Welcome to the KolibriOS-DE wiki!
-KolibriOS - DE is a distributive of KolibriOS adapted for developers.
