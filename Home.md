@@ -7,7 +7,7 @@ You should to install FASM:
 ```bash
 sudo apt install fasm
 ```
-For build, execute build.sh. After this, you can found have kolibri.iso.
+For build, execute build.sh. After this, you can found kolibri.iso.
 
 For try built kolibri.iso, install QEMU:
 ```bash
